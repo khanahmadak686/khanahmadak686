@@ -37,10 +37,11 @@ role-based admin management.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Currently Working On
 
-![Ahmad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=khanahmadak686&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khanahmadak686&layout=compact&hide_border=true)
+- 🔨 Improving CivicConnect — better UI, deployment & documentation
+- 📚 Strengthening DSA fundamentals in JavaScript
+- 🌐 Building a personal portfolio website
 
 ---
 
@@ -48,6 +49,7 @@ role-based admin management.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/khanahmadraza)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:khanahmad.ak686@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/khanahmadak686)
 
 ---
 
